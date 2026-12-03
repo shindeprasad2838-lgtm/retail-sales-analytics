@@ -1,0 +1,101 @@
+product_id,name,category,price,stock
+1,Product Electronics 1,Electronics,43.1,118
+2,Product Health & Beauty 2,Health & Beauty,167.09,290
+3,Product Office Supplies 3,Office Supplies,126.59,118
+4,Product Automotive 4,Automotive,162.17,242
+5,Product Office Supplies 5,Office Supplies,127.06,82
+6,Product Food & Beverage 6,Food & Beverage,99.78,252
+7,Product Clothing 7,Clothing,66.13,476
+8,Product Clothing 8,Clothing,32.05,486
+9,Product Home & Garden 9,Home & Garden,91.42,180
+10,Product Automotive 10,Automotive,318.02,271
+11,Product Automotive 11,Automotive,152.35,54
+12,Product Automotive 12,Automotive,294.36,236
+13,Product Food & Beverage 13,Food & Beverage,11.38,27
+14,Product Clothing 14,Clothing,14.29,180
+15,Product Clothing 15,Clothing,138.66,89
+16,Product Sports & Outdoors 16,Sports & Outdoors,140.45,287
+17,Product Home & Garden 17,Home & Garden,87.47,223
+18,Product Automotive 18,Automotive,108.11,212
+19,Product Home & Garden 19,Home & Garden,54.5,341
+20,Product Books 20,Books,59.61,382
+21,Product Office Supplies 21,Office Supplies,160.01,235
+22,Product Office Supplies 22,Office Supplies,82.45,7
+23,Product Sports & Outdoors 23,Sports & Outdoors,63.83,390
+24,Product Clothing 24,Clothing,119.7,414
+25,Product Health & Beauty 25,Health & Beauty,50.07,171
+26,Product Sports & Outdoors 26,Sports & Outdoors,126.01,139
+27,Product Automotive 27,Automotive,220.53,332
+28,Product Food & Beverage 28,Food & Beverage,61.71,317
+29,Product Books 29,Books,85.07,183
+30,Product Food & Beverage 30,Food & Beverage,85.32,321
+31,Product Home & Garden 31,Home & Garden,197.53,366
+32,Product Toys & Games 32,Toys & Games,147.64,307
+33,Product Clothing 33,Clothing,137.7,165
+34,Product Clothing 34,Clothing,55.33,64
+35,Product Home & Garden 35,Home & Garden,97.11,77
+36,Product Health & Beauty 36,Health & Beauty,92.19,310
+37,Product Home & Garden 37,Home & Garden,143.06,221
+38,Product Home & Garden 38,Home & Garden,122.96,280
+39,Product Home & Garden 39,Home & Garden,138.52,255
+40,Product Toys & Games 40,Toys & Games,29.33,166
+41,Product Automotive 41,Automotive,255.38,448
+42,Product Food & Beverage 42,Food & Beverage,95.42,253
+43,Product Home & Garden 43,Home & Garden,56.49,201
+44,Product Health & Beauty 44,Health & Beauty,116.64,258
+45,Product Books 45,Books,98.06,217
+46,Product Automotive 46,Automotive,205.71,47
+47,Product Office Supplies 47,Office Supplies,14.28,394
+48,Product Sports & Outdoors 48,Sports & Outdoors,85.15,145
+49,Product Sports & Outdoors 49,Sports & Outdoors,145.79,91
+50,Product Automotive 50,Automotive,234.95,400
+51,Product Automotive 51,Automotive,228.9,62
+52,Product Office Supplies 52,Office Supplies,28.53,401
+53,Product Health & Beauty 53,Health & Beauty,183.07,192
+54,Product Health & Beauty 54,Health & Beauty,182.93,26
+55,Product Automotive 55,Automotive,227.61,222
+56,Product Clothing 56,Clothing,149.84,339
+57,Product Sports & Outdoors 57,Sports & Outdoors,86.53,21
+58,Product Automotive 58,Automotive,119.87,446
+59,Product Clothing 59,Clothing,93.42,65
+60,Product Sports & Outdoors 60,Sports & Outdoors,64.84,382
+61,Product Office Supplies 61,Office Supplies,126.84,445
+62,Product Office Supplies 62,Office Supplies,117.2,89
+63,Product Office Supplies 63,Office Supplies,32.81,110
+64,Product Sports & Outdoors 64,Sports & Outdoors,211.94,296
+65,Product Food & Beverage 65,Food & Beverage,55.57,310
+66,Product Health & Beauty 66,Health & Beauty,46.19,365
+67,Product Toys & Games 67,Toys & Games,51.98,141
+68,Product Health & Beauty 68,Health & Beauty,216.97,352
+69,Product Clothing 69,Clothing,35.76,389
+70,Product Books 70,Books,129.2,146
+71,Product Home & Garden 71,Home & Garden,171.93,72
+72,Product Sports & Outdoors 72,Sports & Outdoors,49.12,169
+73,Product Sports & Outdoors 73,Sports & Outdoors,201.08,351
+74,Product Books 74,Books,72.1,300
+75,Product Toys & Games 75,Toys & Games,103.43,197
+76,Product Automotive 76,Automotive,48.7,411
+77,Product Clothing 77,Clothing,86.54,388
+78,Product Toys & Games 78,Toys & Games,113.59,454
+79,Product Food & Beverage 79,Food & Beverage,48.2,254
+80,Product Food & Beverage 80,Food & Beverage,60.29,449
+81,Product Clothing 81,Clothing,148.88,239
+82,Product Food & Beverage 82,Food & Beverage,85.76,412
+83,Product Health & Beauty 83,Health & Beauty,94.12,500
+84,Product Books 84,Books,116.7,258
+85,Product Toys & Games 85,Toys & Games,57.08,150
+86,Product Food & Beverage 86,Food & Beverage,56.99,71
+87,Product Office Supplies 87,Office Supplies,154.76,408
+88,Product Food & Beverage 88,Food & Beverage,89.94,395
+89,Product Electronics 89,Electronics,28.09,325
+90,Product Automotive 90,Automotive,26.19,480
+91,Product Home & Garden 91,Home & Garden,112.61,5
+92,Product Books 92,Books,33.91,357
+93,Product Home & Garden 93,Home & Garden,213.13,159
+94,Product Home & Garden 94,Home & Garden,211.37,453
+95,Product Toys & Games 95,Toys & Games,22.19,189
+96,Product Toys & Games 96,Toys & Games,20.53,345
+97,Product Home & Garden 97,Home & Garden,23.81,325
+98,Product Toys & Games 98,Toys & Games,118.35,391
+99,Product Sports & Outdoors 99,Sports & Outdoors,119.02,51
+100,Product Clothing 100,Clothing,10.21,249

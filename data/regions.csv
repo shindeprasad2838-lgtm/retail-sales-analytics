@@ -1,0 +1,6 @@
+region_id,region_name,sales_target
+1,North,500000
+2,South,450000
+3,East,300000
+4,West,400000
+5,Central,350000

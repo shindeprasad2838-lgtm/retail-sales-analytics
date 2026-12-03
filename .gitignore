@@ -6,12 +6,6 @@ venv/
 .env
 *.env
 
-# Data files
-*.csv
-*.json
-*.db
-*.sqlite3
-
 # Reports
 reports/
 
@@ -28,3 +22,6 @@ my.ini
 # Distribution
 dist/
 build/
+
+# Temporary/Generated (kept in git for portfolio; regenerate with generate_data.py if needed)
+# data/  # Commented out - CSV files are tracked for reproducibility
