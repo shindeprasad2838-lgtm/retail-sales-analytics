@@ -1,0 +1,30 @@
+# Python
+*.pyc
+__pycache__/
+*.pyw
+venv/
+.env
+*.env
+
+# Data files
+*.csv
+*.json
+*.db
+*.sqlite3
+
+# Reports
+reports/
+
+# MySQL
+my.cnf
+my.ini
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Distribution
+dist/
+build/
